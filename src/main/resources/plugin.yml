@@ -1,0 +1,69 @@
+name: Guilds
+version: ${version}
+main: me.glaremasters.guilds.Guilds
+authors: [Glare]
+softdepend: [Vault, WorldGuard, PlaceholderAPI, Essentials]
+api-version: 1.13
+description: Guilds
+website: https://glaremasters.me/discord
+
+permissions:
+  guilds.group.member:
+    children:
+      guilds.command.accept: true
+      guilds.command.ally.accept: true
+      guilds.command.ally.add: true
+      guilds.command.ally.decline: true
+      guilds.command.ally.list: true
+      guilds.command.ally.remove: true
+      guilds.command.bank.balance: true
+      guilds.command.bank.deposit: true
+      guilds.command.bank.withdraw: true
+      guilds.command.boot: true
+      guilds.command.buff: true
+      guilds.command.cancel: true
+      guilds.command.chat: true
+      guilds.command.check: true
+      guilds.command.claim: true
+      guilds.command.code.create: true
+      guilds.command.code.delete: true
+      guilds.command.code.info: true
+      guilds.command.code.list: true
+      guilds.command.code.redeem: true
+      guilds.command.confirm: true
+      guilds.command.create: true
+      guilds.command.decline: true
+      guilds.command.delete: true
+      guilds.command.delhome: true
+      guilds.command.demote: true
+      guilds.command.help: true
+      guilds.command.home: true
+      guilds.command.info: true
+      guilds.command.invite: true
+      guilds.command.language: true
+      guilds.command.leave: true
+      guilds.command.list: true
+      guilds.command.members: true
+      guilds.command.motd: true
+      guilds.command.motd.modify: true
+      guilds.command.prefix: true
+      guilds.command.promote: true
+      guilds.command.rename: true
+      guilds.command.request: true
+      guilds.command.sethome: true
+      guilds.command.status: true
+      guilds.command.transfer: true
+      guilds.command.unclaim: true
+      guilds.command.upgrade: true
+      guilds.command.vault: true
+      guilds.command.war.accept: true
+      guilds.command.war.challenge: true
+      guilds.command.war.deny: true
+      guilds.command.war.join: true
+    default: true
+  guilds.group.admin:
+    children:
+      guilds.command.admin: true
+      guilds.chat.spy: true
+      guilds.group.member: true
+    default: op
